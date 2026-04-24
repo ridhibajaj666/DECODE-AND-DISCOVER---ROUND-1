@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BlackBox Terminal</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at center, #0a0f0a, #000000);
+            color: #00ff88;
+            font-family: "Courier New", monospace;
+            overflow: hidden;
+        }
+        .container {
+            text-align: center;
+            margin-top: 10%;
+        }
+        h1 {
+            font-size: 48px;
+            letter-spacing: 3px;
+            text-shadow: 0 0 10px #00ff88;
+        }
+        p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+        .terminal {
+            margin: 40px auto;
+            width: 60%;
+            padding: 20px;
+            border: 1px solid #00ff88;
+            box-shadow: 0 0 20px #00ff88;
+            text-align: left;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+        .find {
+            color: #000000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>BLACKBOX TERMINAL</h1>
+        <p>> Initializing secure environment...</p>
+
+        <div class="terminal">
+            <p>> boot_sequence.init()</p>
+            <p>> establishing secure tunnel...</p>
+            <p>> decrypting payload... [██████░░░░] 62%</p>
+            <p>> anomaly detected in /var/log/auth.log</p>
+            <!--key: CRYPTO-->
+            <p>> injecting trace into kernel space...</p>
+            <p>> bypassing firewall ruleset (level-3)</p>
+            <p>> access vector identified: hidden layers</p>
+            <p>> hint: surface ≠ truth</p>
+            <p class="blink">> awaiting input...</p>
+        </div>
+
+        <p class="find">ETHERNET</p>
+
+    </div>
+
+</body>
+
+</html>
